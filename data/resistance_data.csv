@@ -1,0 +1,6 @@
+Strain,Antibiotic,Resistance_Level
+E. coli K12,Ampicillin,High
+E. coli K12,Tetracycline,Low
+S. aureus MRSA,Vancomycin,Medium
+S. aureus MRSA,Ampicillin,High
+K. pneumoniae,Imipenem,Low
